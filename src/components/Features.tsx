@@ -23,7 +23,7 @@ export function Features() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="mx-auto max-w-2xl text-center">
           <p className="text-xs font-bold uppercase tracking-widest text-rose-600">
-            Tại sao chọn LUMI Yogurt?
+            Tại sao chọn Láng - Tiệm sữa chua?
           </p>
           <h2 className="mt-2.5 text-3xl font-extrabold tracking-tight text-stone-900 sm:text-4xl">
             Tỉ mỉ trong từng công đoạn, trọn vẹn vị ngon tự nhiên

@@ -1,5 +1,5 @@
 export const siteConfig = {
-  brandName: 'LUMI Yogurt',
+  brandName: 'Láng - Tiệm sữa chua',
   tagline: 'Sữa chua tươi lên men tự nhiên 12 giờ — Mịn mượt, thanh mát, chuẩn vị từ sữa tươi nông trại.',
   ctaPrimary: {
     label: 'Đặt giao lạnh ngay',
@@ -22,7 +22,7 @@ export const siteConfig = {
     description:
       'Được ủ chậm từ nguồn sữa tươi nguyên chất và trái cây tươi tuyển chọn. Ít đường, giàu lợi khuẩn Probiotics, không chất bảo quản — ngon trọn vị, nhẹ nhàng cho vóc dáng.',
     image: '/images/hero.jpg',
-    imageAlt: 'Sữa chua tươi LUMI Yogurt kèm dâu tây, việt quất và mật ong',
+    imageAlt: 'Láng - Tiệm sữa chua kèm dâu tây, việt quất và mật ong',
     floatingCard: {
       title: '10 Tỷ+ Lợi khuẩn sống',
       subtitle: 'Hỗ trợ tiêu hóa & đẹp da mỗi ngày',
@@ -114,7 +114,7 @@ export const siteConfig = {
       name: 'Thu Hà',
       role: 'HLV Pilates, TP.HCM',
       quote:
-        'Mình rất kỹ vụ thành phần khi ăn Eat Clean. LUMI có dòng Nguyên Bản ít đường, giàu protein ăn kèm trái cây buổi sáng cực kỳ hợp.',
+        'Mình rất kỹ vụ thành phần khi ăn Eat Clean. Láng có dòng Nguyên Bản ít đường, giàu protein ăn kèm trái cây buổi sáng cực kỳ hợp.',
     },
     {
       name: 'Hoàng Nam',
@@ -125,7 +125,7 @@ export const siteConfig = {
   ],
   faqs: [
     {
-      question: 'Sữa chua LUMI bảo quản được bao lâu?',
+      question: 'Sữa chua nhà Láng bảo quản được bao lâu?',
       answer:
         'Vì không sử dụng chất bảo quản, sữa chua giữ ngon nhất trong 7–10 ngày khi bảo quản ngăn mát tủ lạnh ở nhiệt độ 2°C – 6°C.',
     },
@@ -135,7 +135,7 @@ export const siteConfig = {
         'Hoàn toàn phù hợp. Dòng Nguyên Bản Organic có hàm lượng đường rất thấp (và có phiên bản 0% đường), an toàn cho trẻ từ 1 tuổi trở lên và người theo chế độ Eat Clean.',
     },
     {
-      question: 'LUMI giao hàng trong bao lâu và có giữ lạnh không?',
+      question: 'Láng giao hàng trong bao lâu và có giữ lạnh không?',
       answer:
         'Đơn nội thành được giao hỏa tốc trong 2 giờ bằng túi giữ nhiệt kèm đá gel, đảm bảo sữa chua đến tay bạn vẫn mát lạnh và giữ nguyên độ sánh mịn.',
     },
@@ -146,7 +146,7 @@ export const siteConfig = {
       'Ưu đãi giảm 15% cho combo 6 hũ dùng thử lần đầu. Nhắn Zalo hoặc gọi hotline để nhận giao lạnh trong 2 giờ.',
     phone: '0901 234 567',
     zaloUrl: 'https://zalo.me/0901234567',
-    email: 'hello@lumiyogurt.vn',
+    email: 'hello@langtiemsuachua.vn',
     address: 'Số 28 Phố Huế, Hai Bà Trưng, Hà Nội',
     hours: '08:00 – 21:00 (Tất cả các ngày trong tuần)',
   },

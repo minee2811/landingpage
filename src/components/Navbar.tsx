@@ -13,7 +13,7 @@ export function Navbar() {
             L
           </span>
           <span>
-            LUMI <span className="font-semibold text-rose-600">Yogurt</span>
+            Láng <span className="font-semibold text-rose-600">- Tiệm sữa chua</span>
           </span>
         </a>
 
